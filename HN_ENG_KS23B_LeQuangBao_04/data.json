@@ -1,0 +1,47 @@
+[
+  {
+    "ma_cong_to": "CT001",
+    "ten_chu_ho": "Nguyen Van A",
+    "so_cu": 1000,
+    "so_moi": 1400,
+    "tieu_thu": 400,
+    "thanh_tien": 1200000,
+    "muc_ap_dung": "Mức 3 (Cao)"
+  },
+  {
+    "ma_cong_to": "CT004",
+    "ten_chu_ho": "Nguyen Van D",
+    "so_cu": 1000,
+    "so_moi": 1100,
+    "tieu_thu": 100,
+    "thanh_tien": 300000,
+    "muc_ap_dung": "Mức 2"
+  },
+  {
+    "ma_cong_to": "CT005",
+    "ten_chu_ho": "Nguyen Vna A",
+    "so_cu": 100,
+    "so_moi": 130,
+    "tieu_thu": 30,
+    "thanh_tien": 90000,
+    "muc_ap_dung": "Mức 1"
+  },
+  {
+    "ma_cong_to": "CT003",
+    "ten_chu_ho": "Nguyen thi C",
+    "so_cu": 100,
+    "so_moi": 120,
+    "tieu_thu": 20,
+    "thanh_tien": 60000,
+    "muc_ap_dung": "Mức 1"
+  },
+  {
+    "ma_cong_to": "CT002",
+    "ten_chu_ho": "Nguyen Van B",
+    "so_cu": 1000,
+    "so_moi": 1010,
+    "tieu_thu": 10,
+    "thanh_tien": 30000,
+    "muc_ap_dung": "Mức 1"
+  }
+]
